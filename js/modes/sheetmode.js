@@ -338,6 +338,7 @@ export class SheetMode {
       if (action === 'RIGHT') { ed.right(); return true; }
       if (action === 'DEL') { ed.del(); f.ready = false; return true; }
       if (action.startsWith('t:')) { ed.insertToken(action.slice(2)); f.ready = false; }
+      else if (action.startsWith('p:')) { ed.insertTemplate(action.slice(2)); f.ready = false; }
       return true;
     }
     if (this.grab) {

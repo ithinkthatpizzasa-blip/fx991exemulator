@@ -373,6 +373,7 @@ ex('p33 Ex1 constants and =A1+7', SEX1, '35,42,,;42,,,;49,,,;,,,;,,,;,,,', SHEET
 ex('p34 Ex2 Grab =A2+7', SEX1 + ' ALPHA CALC OPTN 2 ◀ = + 7 =', '35,42,,;42,49,,;49,,,;,,,;,,,;,,,', SHEET);
 ex('p35 Ex3 =Sum(A1:A3)', SEX1 + ' ◀ ▼ ▼ ALPHA CALC OPTN ▼ 4 ALPHA (−) 1 : ALPHA (−) 3 ) =', '35,42,,;42,,,;49,,,;126,,,;,,,;,,,', SHEET);
 ex('p36 Ex4 Fill Formula =2A1−3 into B1:B3', SEX1 + ' ▲ OPTN 1 2 ALPHA (−) 1 - 3 = ▶ ▶ ▶ ▶ ▶ ▶ DEL 3 = =', '35,67,,;42,81,,;49,95,,;,,,;,,,;,,,', SHEET);
+ex('Fill Formula accepts ^ (power template) =A1^2 into B1:B3', SEX1 + ' ▲ OPTN 1 ALPHA (−) 1 x^ 2 ▶ = ▶ ▶ ▶ ▶ ▶ ▶ DEL 3 = =', '35,1225,,;42,1764,,;49,2401,,;,,,;,,,;,,,', SHEET);
 ex('p36 Ex5 Fill Value B1×3 into C1:C3', SEX1 + ' ▲ OPTN 1 2 ALPHA (−) 1 - 3 = ▶ ▶ ▶ ▶ ▶ ▶ DEL 3 = = ▶ OPTN 2 ALPHA DMS 1 × 3 = ▶ ▶ ▶ ▶ ▶ ▶ DEL 3 = =',
   '35,67,201,;42,81,243,;49,95,285,;,,,;,,,;,,,', SHEET);
 ex('p39 Circular ERROR', 'ALPHA CALC ALPHA (−) 1 =', 'Circular ERROR', SHEET);
